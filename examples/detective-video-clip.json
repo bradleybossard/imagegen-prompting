@@ -1,0 +1,110 @@
+{
+  "metadata": {
+    "prompt_format": "timeline_sequence_format",
+    "video_length": 8
+  },
+  "prompt": {
+    "scene_description": {
+      "video_type_description": {
+        "label": "Cinematic Shot",
+        "description": "A shot designed with artistic intent, emphasizing strong composition, deliberate lighting, and a shallow depth of field to create a film-like, atmospheric quality. This approach elevates the visual narrative beyond simple documentation.",
+        "example": "The opening shots of Denis Villeneuve's 'Blade Runner 2049' use grand scale, atmospheric haze, and precise composition to immediately establish the film's dystopian, melancholic world, making every frame feel like a painting."
+      },
+      "scene_image_description": {
+        "label": "Scene Image (Not Provided)",
+        "description": "No scene image was provided. If one were supplied, it would serve as a crucial visual reference for character design, mood, and set dressing.",
+        "example": "For 'The Godfather', director Francis Ford Coppola and cinematographer Gordon Willis would have used reference photos of 1940s New York and period paintings to establish the film's signature chiaroscuro lighting and sepia-toned color palette, ensuring historical and tonal accuracy."
+      },
+      "consolidated_shot_description": {
+        "scene": {
+          "label": "A late-night detective's office overlooking a rain-swept city.",
+          "description": "The setting is a cramped, dimly lit office cluttered with case files, an overflowing ashtray, and a bottle of whiskey. It's a classic private eye's sanctuary, a bastion against the corrupt city it overlooks.",
+          "example": "This scene evokes the claustrophobic and morally ambiguous office of Jake Gittes in Roman Polanski's 'Chinatown', where the environment is a direct reflection of the protagonist's chaotic internal state."
+        },
+        "visual_style": {
+          "label": "Neo-Noir with high contrast and deep shadows.",
+          "description": "A modern interpretation of the classic film noir style, characterized by stark lighting, wet surfaces reflecting neon lights, and a pervasive sense of urban decay and moral ambiguity.",
+          "example": "The visual style mirrors David Fincher's 'Se7en', which uses desaturated colors, deep, inky blacks, and relentless rain to create a oppressive atmosphere of dread and decay."
+        },
+        "camera_movement": {
+          "label": "Slow Push-In (Dolly In)",
+          "description": "A subtle, almost imperceptible forward movement of the camera towards the subject. This technique gradually increases intimacy and psychological intensity, drawing the audience into the character's headspace.",
+          "example": "Stanley Kubrick famously used the slow push-in in 'The Shining' to build suspense and signify a character's descent into madness, making the viewer an uneasy participant in the unfolding horror."
+        },
+        "main_subject": {
+          "label": "A grizzled, world-weary detective.",
+          "description": "The detective is the focal point, embodying the hardboiled archetype. His weary expression and cynical posture tell a story of countless sleepless nights and moral compromises.",
+          "example": "The subject is an homage to iconic noir protagonists like Sam Spade from 'The Maltese Falcon', a man whose cynical exterior shields a complex, and often compromised, moral code."
+        },
+        "background": {
+          "label": "A large window with rain-streaked glass showing a blurred, neon-lit cityscape.",
+          "description": "The background provides context and mood, with the city lights bleeding through the rain to create a beautiful yet melancholic bokeh effect. It frames the detective in his isolation against the sprawling, indifferent metropolis.",
+          "example": "Cinematographer Roger Deakins often uses backgrounds to tell a story, such as in 'Blade Runner 2049', where the out-of-focus cityscapes are as crucial to the film's lonely mood as the main characters."
+        },
+        "lighting_and_mood": {
+          "label": "Low-key, single-source lighting creating a somber, introspective mood.",
+          "description": "Dominated by a single desk lamp, the lighting utilizes the chiaroscuro technique—strong contrasts between light and dark—to sculpt the detective's face and cast long, dramatic shadows. The mood is one of exhaustion and contemplation.",
+          "example": "This lighting is directly inspired by the German Expressionist techniques seen in Carol Reed's 'The Third Man', where dramatic shadows and canted angles are used to create a world of paranoia and moral corruption."
+        },
+        "color_palette": {
+          "label": "Desaturated blues, grays, and deep blacks, punctuated by the amber glow of the lamp.",
+          "description": "The color scheme is intentionally limited and cold, reflecting the detective's bleak outlook. The warm lamplight provides a single point of solace in the otherwise oppressive darkness.",
+          "example": "The palette is similar to that used in Nicolas Winding Refn's 'Drive', where a cool, desaturated primary palette is broken by specific, emotionally charged colors to heighten dramatic moments."
+        },
+        "audio_cues": {
+          "label": "The gentle patter of rain, a distant siren, and the clink of a coffee cup.",
+          "description": "The soundscape is minimalist and atmospheric, designed to enhance the sense of isolation and urban melancholy. A faint, mournful saxophone melody could drift in to complete the noir feel.",
+          "example": "The use of ambient city sounds to build a realistic and immersive world is a key feature of the sound design in Michael Mann's 'Heat', where the audio landscape is as much a character as the protagonists."
+        }
+      }
+    },
+    "timeline": [
+      {
+        "start_time": 0,
+        "end_time": 8,
+        "camera_setup": {
+          "shot_type": {
+            "label": "Medium Close-Up (MCU)",
+            "description": "The camera frames the subject from the chest up, allowing for a clear view of facial expressions while maintaining some connection to the environment.",
+            "example": "Quentin Tarantino frequently uses the MCU during dialogue-heavy scenes in 'Pulp Fiction' to capture the subtle shifts in power and emotion between characters."
+          },
+          "camera_movement": "A very slow, deliberate push-in, starting as a medium shot and ending on a tight close-up of the detective's face.",
+          "camera_angle": "Eye-level, creating a direct, personal connection with the detective and placing the viewer on his level.",
+          "lens_and_focus": "A 35mm prime lens with a shallow depth of field (f/2.2), keeping the detective sharp while the background city lights blur into an abstract, melancholic pattern. The focus pulls slightly to his eyes as he delivers the line."
+        },
+        "key_elements": {
+          "character_description": {
+            "label": "Grizzled Detective (Philip Marlowe Archetype)",
+            "description": "A man in his late 50s, with a face that holds the map of every dead-end case. He wears a worn, tan trench coat over a white shirt and loosened tie. His weary, intelligent eyes are the focal point.",
+            "example": "This character is a direct descendant of Humphrey Bogart's portrayal of Philip Marlowe in 'The Big Sleep' (1946), where the character's cynicism and wit are conveyed through world-weary posture and sharp, understated delivery."
+          },
+          "action_and_shot": {
+            "label": "Reflective moment of cynicism",
+            "description": "The detective sits at his desk, bathed in the singular light of his lamp. He slowly brings a steaming coffee mug to his lips but pauses just before drinking. His gaze is distant, looking through the rain-streaked window at the city beyond. The camera slowly pushes in, capturing the subtle despair in his eyes as he speaks his internal monologue.",
+            "example": "The shot is structured like the introspective moments of Travis Bickle in 'Taxi Driver', where a character's quiet actions and internal voiceover reveal a deep-seated disillusionment with the urban environment."
+          },
+          "character_dialogue": {
+            "label": "Hardboiled Internal Monologue",
+            "dialogue": "Detective (gravelly whisper): \"Another night, another dead end. This city… it never sleeps, it just bleeds.\"",
+            "description": "The dialogue is delivered internally, as a voiceover, with a dry, gravelly texture. The pacing is slow, with a significant pause after 'This city...'.",
+            "example": "This style of dialogue emulates the iconic voiceover narration in classic noir films like Billy Wilder's 'Double Indemnity', where the protagonist's cynical narration frames the story and reveals his fatalistic worldview."
+          }
+        }
+      }
+    ],
+    "assembled_elements": {
+      "prompt": "cinematic medium close-up, a grizzled detective in a worn trench coat, reminiscent of Philip Marlowe from 'The Big Sleep', sits at his cluttered office desk late at night. The visual style is neo-noir, high contrast with deep shadows. The lighting is low-key, with a single amber desk lamp casting dramatic chiaroscuro shadows. Outside a large window, rain streaks down as the neon-lit city blurs into a melancholic bokeh. The color palette is desaturated blues and blacks. The camera performs a very slow push-in on the detective's weary face as he slowly sips coffee, his expression reflecting a deep cynicism. He whispers in a gravelly voiceover, 'Another night, another dead end. This city… it never sleeps, it just bleeds.' The audio includes the soft patter of rain and a distant siren. Ultra-realistic, 8k, photorealistic."
+    },
+    "negative_prompts": [
+      "blurry",
+      "oversaturated",
+      "cartoon",
+      "CGI",
+      "3d render",
+      "poor lighting",
+      "text",
+      "watermark",
+      "no subtitles"
+    ]
+  }
+}
